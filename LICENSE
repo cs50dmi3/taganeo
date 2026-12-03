@@ -1,99 +1,237 @@
-========================================
-Open-Source License: GNU GPLv3
-Commercial License: Proprietary License
-========================================
+Dmitrij Teterja Non-Commercial Attribution License
+(DTT-NCAL) v1.0
 
-Copyright (c) 2025 D. Teterja
+Copyright (c) 2026 Dmitrij Teterja
+All rights reserved.
 
-This software is provided under a **dual licensing model**.  
-Users may choose to use the software under the terms of either:
+IMPORTANT
 
-1. **GNU General Public License version 3 (GPLv3)**  
-   - OR -
-2. **Commercial License** obtained directly from the author.
+This software is provided under the terms of this license.
+By using, copying, modifying, or distributing this software, you
+agree to be bound by the terms below.
 
-Please read the details below.
+1. DEFINITIONS
 
-----------------------------------------
-1. GNU GENERAL PUBLIC LICENSE v3 (GPLv3)
-----------------------------------------
+"Software" means the source code, object code, executable files,
+scripts, configuration files, documentation, examples, assets,
+and other materials contained in or distributed as part of this
+project, except for third-party components that are expressly
+identified as being subject to their own licenses.
 
-You may use, modify, and distribute this software under the terms of the
-GNU General Public License version 3, published by the Free Software Foundation.
+"Author" means Dmitrij Teterja.
 
-A full copy of the GPLv3 license is included below.
+"Derivative Work" means any work based upon, incorporating,
+modifying, adapting, translating, or otherwise substantially
+reusing any part of the Software.
 
-If you choose the GPLv3 option:
-- Any modified version you distribute MUST also be released under GPLv3.
-- You MUST make the complete source code of the modified version publicly available.
-- You may NOT sublicense the software under more restrictive terms.
-- You may NOT use the software or its modifications in closed-source or proprietary products.
+"Commercial Use" means any use that is primarily intended for,
+directed toward, or connected with commercial advantage,
+financial compensation, revenue generation, sale, licensing,
+paid services, or other monetary benefit.
 
-Full license text:
----------------------------------------------------------------------
-GNU GENERAL PUBLIC LICENSE  
-Version 3, 29 June 2007  
+Commercial Use includes, without limitation:
 
-Copyright (C) 2007 Free Software Foundation, Inc.
-<https://fsf.org/>  
-Permission is granted to copy and distribute verbatim copies
-of this license document, but changing it is not allowed.
+- selling the Software or a Derivative Work;
+- licensing the Software or a Derivative Work for payment;
+- incorporating the Software into a product or service offered
+  for payment;
+- using the Software to provide paid services to third parties;
+- using the Software as part of a paid SaaS, hosted, cloud, or
+  subscription service;
+- distributing the Software as part of a commercial product;
+- using the Software in a business operation where such use is
+  directly connected with generating commercial revenue.
 
-[... Insert the full GPLv3 text here.  
-You can paste the official version from:  
-https://www.gnu.org/licenses/gpl-3.0.txt ...]
----------------------------------------------------------------------
+"Non-Commercial Use" means use that is not Commercial Use,
+including personal use, private use, educational use, academic
+research, experimentation, evaluation, and other activities that
+are not primarily intended for commercial advantage or monetary
+compensation.
 
-----------------------------------------
-2. COMMERCIAL LICENSE (Proprietary)
-----------------------------------------
+2. GRANT OF RIGHTS
 
-A **commercial license** is available for organizations or individuals
-who want to:
+Subject to the conditions of this license, the Author grants you
+a worldwide, non-exclusive, royalty-free, non-transferable license to:
 
-- use the software in **closed-source applications**
-- integrate it into **commercial or proprietary products**
-- keep modifications private without releasing source code
-- avoid the copyleft obligations of GPLv3
-- receive professional support or customization options
+a) use the Software for Non-Commercial Use;
 
-Under the Commercial License:
-- You may use, modify, sublicense, and distribute the software
-  as part of proprietary products.
-- You are NOT required to disclose source code for modifications.
-- You may integrate the software into internal, external, or paid services.
-- Fees depend on the scope of usage (commercial, SaaS, redistribution, etc.).
+b) copy the Software;
 
-To obtain a Commercial License, please contact:
+c) study the Software;
 
-**Email:** [your-email@example.com]  
-**Website:** [your-website-or-github]  
+d) modify and adapt the Software;
 
-----------------------------------------
-3. LICENSE SELECTION CLARIFICATION
-----------------------------------------
+e) create Derivative Works;
 
-You may choose EITHER license (GPLv3 or Commercial).
+f) distribute the Software and Derivative Works, provided that
+   such distribution is itself Non-Commercial Use and complies
+   with this license.
 
-If you use the software without obtaining a commercial license,
-the GPLv3 terms automatically apply.
+3. ATTRIBUTION REQUIREMENT
 
-If you purchase a commercial license, you may disregard GPLv3 terms
-for your commercial usage.
+Attribution to the Author is mandatory.
 
-----------------------------------------
-4. WARRANTY DISCLAIMER
-----------------------------------------
+Whenever any part of the Software is used, copied, incorporated,
+modified, adapted, distributed, or otherwise reused, the
+following attribution must be retained:
+
+    "Copyright (c) 2026 Dmitrij Teterja"
+
+and, where reasonably possible, the following statement should
+also be provided:
+
+    "Based on software by Dmitrij Teterja."
+
+The attribution requirement applies even if only a portion of the
+Software is used.
+
+The attribution must not be removed, obscured, hidden, or altered
+in a manner that makes the identity of the Author unclear.
+
+For source-code use, the attribution should be retained in the
+relevant source file, license file, NOTICE file, or other
+appropriate accompanying documentation.
+
+For executable or user-facing applications, the attribution should
+be displayed in an appropriate location such as an About, Credits,
+Legal Notices, Documentation, or similar section, where such a
+section exists.
+
+For documentation, publications, presentations, websites, or
+other materials incorporating a portion of the Software, the
+attribution must be included in an appropriate accompanying
+location.
+
+4. NON-COMMERCIAL RESTRICTION
+
+The Software may not be used for Commercial Use without prior
+written permission from the Author.
+
+No person or organization receiving the Software under this
+license is granted any right to:
+
+- sell the Software;
+- sell a Derivative Work;
+- commercially license the Software or a Derivative Work;
+- include the Software in a paid product or service;
+- operate a paid hosted or SaaS service substantially based on
+  the Software;
+- use the Software to provide paid services to third parties; or
+- otherwise commercially exploit the Software.
+
+A separate written commercial license may be obtained from the
+Author.
+
+5. DISTRIBUTION
+
+Any distribution of the Software or a Derivative Work must:
+
+a) remain subject to this license;
+
+b) include a copy of this license;
+
+c) retain all existing copyright and attribution notices;
+
+d) clearly identify modifications where reasonably possible; and
+
+e) remain Non-Commercial Use unless the Author has granted
+   separate written permission for Commercial Use.
+
+6. DERIVATIVE WORKS
+
+Derivative Works are permitted for Non-Commercial Use.
+
+A Derivative Work must retain attribution to the Author whenever
+any material portion of the original Software remains incorporated
+in the Derivative Work.
+
+This requirement applies regardless of whether the Software has
+been modified, refactored, translated, rewritten, combined with
+other code, or incorporated into a larger work.
+
+7. THIRD-PARTY COMPONENTS
+
+This license applies only to material for which the Author has
+the right to grant this license.
+
+Third-party libraries, frameworks, dependencies, fonts, images,
+models, datasets, and other materials included with or used by
+the Software may be subject to separate licenses.
+
+You must comply with all applicable third-party licenses.
+
+Nothing in this license grants rights to third-party material
+beyond the rights granted by its respective license.
+
+8. COPYRIGHT
+
+The Software remains protected by applicable copyright and other
+intellectual-property laws.
+
+Except for the rights expressly granted by this license, all
+rights are reserved by the Author.
+
+9. TRADEMARKS
+
+This license does not grant permission to use the Author's name,
+trademarks, logos, service marks, product names, or other branding
+for purposes of endorsement, sponsorship, or commercial
+promotion.
+
+The attribution rights granted by this license do not constitute
+an endorsement by the Author.
+
+10. NO WARRANTY
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+NON-INFRINGEMENT, OR ACCURACY.
 
-IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
-SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHOR
+SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
 
-----------------------------------------
-END OF LICENSE FILE
-----------------------------------------
+11. TERMINATION
+
+Your rights under this license automatically terminate if you
+violate any material term of this license.
+
+Upon termination, you must cease the use and distribution of the
+Software, except to the extent that applicable law provides
+otherwise.
+
+Rights granted to recipients who have received an authorized copy
+of the Software before termination are not automatically revoked
+solely because another party has violated this license.
+
+12. COMMERCIAL LICENSING
+
+Commercial use may be authorized separately by the Author.
+
+For commercial licensing inquiries, contact:
+
+Dmitrij Teterja
+xtorr@seznam.cz
+
+13. GOVERNING LAW
+
+This license shall be interpreted in accordance with applicable
+law.
+
+If any provision of this license is determined to be invalid or
+unenforceable, the remaining provisions shall remain in effect to
+the maximum extent permitted by law.
+
+14. ENTIRE LICENSE
+
+This license constitutes the permission granted by the Author for
+use of the Software under the terms stated herein.
+
+No rights are granted except those expressly stated in this
+license.
+
+Copyright (c) 2026 Dmitrij Teterja
+All rights reserved.
