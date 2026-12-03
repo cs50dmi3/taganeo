@@ -65,15 +65,9 @@ Search (RESTful) API → Client Applications / Pipelines
 
 ## Technologies Used
 
-> *(Modify according to your actual stack.)*
-
-- **Python / TypeScript**  
-- **Elasticsearch / OpenSearch**  
-- **PostgreSQL / DuckDB**  
-- **MinIO / AWS S3**  
-- **FastAPI**  
-- **spaCy / Hugging Face Tokenizers**  
-- **Docker / Kubernetes**
+- **Python / Flask**
+- **RESTful API**
+- **BTRFS**  
 
 ---
 
