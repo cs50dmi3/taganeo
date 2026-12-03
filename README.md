@@ -88,19 +88,14 @@ git clone https://github.com/your-username/your-repo-name.git
 cd your-repo-name
 
 ### Install dependencies:
-pip install -r requirements.txt
-
+./install.sh
 
 ### Run the pipeline:
-python run_pipeline.py
+./run.sh
 
 ### Contributing
 Contributions, feature requests, and improvements are welcome.
 Please submit a pull request or open an issue.
-
-### License
-This project is licensed under the MIT License.
-See the LICENSE file for details.
 
 ### Contact
 If you have questions or suggestions, feel free to reach out or open an issue on GitHub.
