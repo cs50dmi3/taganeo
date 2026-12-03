@@ -1,0 +1,6 @@
+# Copyright © 2026 Dmitrij Teterja
+# Licensed under the Dmitrij Teterja Non-Commercial Attribution License
+# (DTT-NCAL) v1.0.
+#
+# Commercial use is prohibited without separate written permission.
+# See LICENSE for the complete license terms.
